@@ -1,0 +1,98 @@
+/* ============================================================
+   FIGURAID LTD — Dark / Light Mode Overrides
+   dark-light.css
+   ============================================================ */
+
+[data-theme="light"] {
+  --bg:            #F9F4F5;
+  --bg-surface:    #F0E8F0;
+  --bg-card:       #FFFFFF;
+  --bg-elevated:   #F5F0F8;
+  --border-color:  rgba(80,47,76,0.15);
+  --text:          #1A0E1A;
+  --text-muted:    #5C4A58;
+  --text-soft:     #70587C;
+  --shadow-color:  rgba(80,47,76,0.14);
+  --glow:          rgba(112,88,124,0.25);
+  --glow-strong:   rgba(112,88,124,0.45);
+  --brand-accent:  #502F4C;
+  --brand-accent-gl: #70587C;
+  --hero-overlay:  linear-gradient(135deg, rgba(249,244,245,0.70) 0%, rgba(240,232,240,0.40) 100%);
+  --navbar-bg:     rgba(249,244,245,0.88);
+  --footer-bg:     #F0E8F0;
+  --input-bg:      rgba(255,255,255,0.9);
+  --input-border:  rgba(80,47,76,0.20);
+}
+
+[data-theme="light"] .navbar-nav .nav-link { color: var(--text-soft) !important; }
+[data-theme="light"] .navbar-nav .nav-link:hover,
+[data-theme="light"] .navbar-nav .nav-link.active-link { color: var(--brand-accent) !important; }
+[data-theme="light"] .navbar .dropdown-menu { background: #fff; box-shadow: 0 16px 40px rgba(80,47,76,0.14); }
+[data-theme="light"] .navbar .dropdown-item { color: var(--text-soft); }
+[data-theme="light"] .navbar .dropdown-item:hover { background: rgba(200,184,219,0.12); color: var(--brand-accent); }
+[data-theme="light"] .navbar-toggler-icon { background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba(80,47,76,0.9)' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e") !important; }
+[data-theme="light"] #themeToggle { border-color: rgba(80,47,76,0.25); color: var(--brand-primary); }
+[data-theme="light"] #themeToggle:hover { border-color: var(--brand-accent); color: var(--brand-accent); }
+[data-theme="light"] .logo-carousel-wrap::before { background: linear-gradient(90deg, var(--bg), transparent); }
+[data-theme="light"] .logo-carousel-wrap::after  { background: linear-gradient(-90deg, var(--bg), transparent); }
+[data-theme="light"] .code-preview { background: #1A0E1A; }
+[data-theme="light"] .pull-quote {
+  background: linear-gradient(135deg, var(--brand-primary) 0%, var(--brand-accent) 60%, var(--brand-accent-gl) 100%);
+  -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
+}
+[data-theme="light"] .display-hero {
+  background: linear-gradient(135deg, var(--brand-primary) 20%, var(--brand-accent) 100%);
+  -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
+}
+[data-theme="light"] .footer-newsletter button { background: var(--brand-primary); }
+[data-theme="light"] .footer-newsletter button:hover { background: var(--brand-accent); }
+[data-theme="light"] .security-badge { background: rgba(80,47,76,0.06); border-color: rgba(80,47,76,0.15); color: var(--brand-primary); }
+[data-theme="light"] .stat-number { text-shadow: 0 0 20px rgba(112,88,124,0.3); }
+[data-theme="light"] .page-hero { background: linear-gradient(135deg, #F9F4F5 0%, #F0E8F0 60%, #FFFFFF 100%); }
+.cta-banner { background: linear-gradient(135deg, #502F4C 0%, #1A0E1A 100%) !important; }
+
+/* Network Diagram SVG Light Mode Overrides */
+[data-theme="light"] .diagram-svg rect[fill="rgba(18,18,42,0.6)"] { fill: #FFFFFF !important; stroke: rgba(80,47,76,0.15) !important; }
+[data-theme="light"] .diagram-svg rect[fill="rgba(22,22,107,0.8)"] { fill: #F5F0F8 !important; stroke: var(--brand-primary) !important; }
+[data-theme="light"] .diagram-svg text[fill="#C8B8DB"],
+[data-theme="light"] .diagram-svg text[fill="#70587C"] { fill: var(--brand-primary) !important; }
+[data-theme="light"] .diagram-svg text[fill="rgba(168,178,216,0.8)"] { fill: var(--text-muted) !important; }
+[data-theme="light"] .diagram-svg text[fill="rgba(88,92,144,0.7)"] { fill: var(--text-muted) !important; }
+[data-theme="light"] .diagram-svg circle { fill: #F5F0F8 !important; stroke: var(--brand-primary) !important; }
+[data-theme="light"] .diagram-svg line { stroke: rgba(80,47,76,0.08) !important; }
+
+[data-theme="light"] #architecture svg rect[fill="rgba(18,18,42,0.7)"],
+[data-theme="light"] .page-hero svg rect[fill="rgba(18,18,42,0.5)"],
+[data-theme="light"] #figureweb svg rect[fill="rgba(18,18,42,0.5)"] { fill: #FFFFFF !important; stroke: rgba(80,47,76,0.15) !important; }
+
+[data-theme="light"] #architecture svg rect[fill="rgba(22,22,107,0.6)"],
+[data-theme="light"] #architecture svg rect[fill="rgba(22,22,107,0.8)"],
+[data-theme="light"] #architecture svg rect[fill="rgba(22,22,107,0.9)"],
+[data-theme="light"] #figureweb svg rect[fill="rgba(22,22,107,0.8)"],
+[data-theme="light"] #figureweb svg rect[fill="rgba(22,22,107,0.6)"],
+[data-theme="light"] .page-hero svg polygon[fill="rgba(22,22,107,0.5)"] { fill: #F5F0F8 !important; stroke: var(--brand-primary) !important; }
+
+[data-theme="light"] #architecture svg text[fill="#C8B8DB"],
+[data-theme="light"] #architecture svg text[fill="#70587C"],
+[data-theme="light"] .page-hero svg text[fill="#C8B8DB"],
+[data-theme="light"] #figureweb svg text[fill="#C8B8DB"],
+[data-theme="light"] #figureweb svg text[fill="#70587C"] { fill: var(--brand-primary) !important; }
+
+[data-theme="light"] #architecture svg text[fill="rgba(168,178,216,0.8)"],
+[data-theme="light"] #architecture svg text[fill="rgba(168,178,216,0.6)"],
+[data-theme="light"] #architecture svg text[fill="rgba(168,178,216,0.5)"],
+[data-theme="light"] #architecture svg text[fill="rgba(112,88,124,0.6)"],
+[data-theme="light"] #architecture svg text[fill="rgba(200,184,219,0.6)"],
+[data-theme="light"] #architecture svg text[fill="rgba(88,92,144,0.6)"],
+[data-theme="light"] #figureweb svg text[fill="rgba(168,178,216,0.7)"],
+[data-theme="light"] #figureweb svg text[fill="rgba(168,178,216,0.5)"],
+[data-theme="light"] #figureweb svg text[fill="rgba(112,88,124,0.7)"],
+[data-theme="light"] #figureweb svg text[fill="rgba(112,88,124,0.8)"] { fill: var(--text-muted) !important; }
+
+/* Article Cards & Thumbs Light Mode Overrides */
+[data-theme="light"] .article-thumb { background: linear-gradient(135deg, #F9F4F5 0%, #F0E8F0 100%); border-bottom: 1px solid var(--border-color); }
+[data-theme="light"] .article-thumb::before { display: none; }
+[data-theme="light"] .article-thumb svg stop[style*="#16166B"],
+[data-theme="light"] .article-thumb svg stop[style*="#0A0A3A"],
+[data-theme="light"] .article-thumb svg stop[style*="#0F0F2E"] { stop-color: #F0E8F0 !important; }
+[data-theme="light"] .article-thumb svg text { fill: var(--brand-primary) !important; }

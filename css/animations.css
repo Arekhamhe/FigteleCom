@@ -1,0 +1,166 @@
+/* ============================================================
+   FIGURAID LTD — Animations & Keyframes
+   animations.css
+   ============================================================ */
+
+/* ---- Pulse Dot (Hero badge) ---- */
+@keyframes pulse-dot {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50%       { opacity: 0.5; transform: scale(0.8); }
+}
+
+/* ---- Typed cursor blink ---- */
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0; }
+}
+
+/* ---- Hero text type in ---- */
+@keyframes typeIn {
+  from { width: 0; }
+  to   { width: 100%; }
+}
+
+/* ---- Bounce arrow (scroll indicator) ---- */
+@keyframes bounce-arrow {
+  0%, 100% { transform: translate(-50%, 0); }
+  50%       { transform: translate(-50%, 8px); }
+}
+
+/* ---- Pulse glow ---- */
+@keyframes pulse-glow {
+  0%, 100% { box-shadow: 0 0 10px rgba(112,88,124,0.15); }
+  50%       { box-shadow: 0 0 30px rgba(112,88,124,0.50); }
+}
+
+/* ---- Float ---- */
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50%       { transform: translateY(-14px); }
+}
+
+/* ---- SVG Network node pulse ---- */
+@keyframes node-pulse {
+  0%, 100% { r: 5; opacity: 1; }
+  50%       { r: 8; opacity: 0.6; }
+}
+
+/* ---- Wave shift (CTA banner) ---- */
+@keyframes wave-shift {
+  from { background-position: 0 0; }
+  to   { background-position: 80px 80px; }
+}
+
+/* ---- Logo carousel ---- */
+@keyframes logo-scroll {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-50%); }
+}
+
+/* ---- Fade in ---- */
+@keyframes fade-in {
+  from { opacity: 0; transform: translateY(10px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* ---- Pop in ---- */
+@keyframes pop-in {
+  0%   { transform: scale(0); }
+  70%  { transform: scale(1.2); }
+  100% { transform: scale(1); }
+}
+
+/* ---- Spin ---- */
+@keyframes spin-once {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+
+/* ---- Signal wave (SIP Trunking hero) ---- */
+@keyframes signal-wave {
+  0%   { stroke-dashoffset: 0; }
+  100% { stroke-dashoffset: -200; }
+}
+
+/* ---- Globe rotate ---- */
+@keyframes globe-spin {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+
+/* ---- Neon scan line (background) ---- */
+@keyframes scan-line {
+  0%   { top: 0; opacity: 0.15; }
+  100% { top: 100%; opacity: 0; }
+}
+
+/* ---- Diagonal grid shift ---- */
+@keyframes grid-drift {
+  from { background-position: 0 0; }
+  to   { background-position: 50px 50px; }
+}
+
+/* ---- Pulsing map dot ---- */
+@keyframes map-pulse {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50%       { transform: scale(2.5); opacity: 0; }
+}
+
+/* ---- Message bubble float ---- */
+@keyframes bubble-float {
+  0%, 100% { transform: translateY(0) rotate(-2deg); }
+  50%       { transform: translateY(-12px) rotate(2deg); }
+}
+
+/* ---- Connection draw ---- */
+@keyframes draw-line {
+  from { stroke-dashoffset: 400; }
+  to   { stroke-dashoffset: 0; }
+}
+
+/* ---- Progress bar fill ---- */
+@keyframes bar-fill {
+  from { width: 0; }
+  to   { width: var(--target-width); }
+}
+
+/* ---- Circuit trace ---- */
+@keyframes circuit-trace {
+  0%   { stroke-dashoffset: 1000; opacity: 0.2; }
+  50%  { opacity: 1; }
+  100% { stroke-dashoffset: 0; opacity: 0.2; }
+}
+
+/* ---- Active element classes using keyframes ---- */
+.animate-float { animation: float 4s ease-in-out infinite; }
+.animate-pulse-glow { animation: pulse-glow 3s ease infinite; }
+.animate-fade-in { animation: fade-in 0.5s ease forwards; }
+.animate-spin { animation: spin-once 0.5s ease forwards; }
+
+/* ---- AOS custom overrides ---- */
+[data-aos="zoom-glow"] {
+  opacity: 0;
+  transform: scale(0.9);
+  transition-property: opacity, transform;
+}
+[data-aos="zoom-glow"].aos-animate {
+  opacity: 1;
+  transform: scale(1);
+}
+
+/* ---- prefers-reduced-motion ---- */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  [data-aos] {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+}

@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Figuraid Ltd — Global telecommunications infrastructure provider. SIP Trunking, DID Numbers, Messaging, and Voice Routing for telecom operators and enterprise." />
+  <title>Figuraid Ltd — Global Telecommunications Infrastructure</title>
+
+  <!-- Bootstrap 5.3.3 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+  <!-- AOS -->
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/dark-light.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <!-- Theme applied before paint -->
+  <script>
+    (function(){var t=localStorage.getItem('figuraid-theme')||'dark';document.documentElement.setAttribute('data-theme',t);})();
+  </script>
+</head>
+<body>
+
+<!-- ===== NAVBAR ===== -->
+<nav class="navbar navbar-expand-lg fixed-top" id="mainNavbar">
+  <div class="container">
+    <a class="navbar-brand-logo" href="index.html">FIGURAID</a>
+    <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarCollapse">
+      <ul class="navbar-nav mx-auto gap-1">
+        <li class="nav-item"><a class="nav-link active-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="services.html" role="button" data-bs-toggle="dropdown">Services</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="sip-trunking.html"><i class="bi bi-telephone-outbound me-2"></i>SIP Trunking</a></li>
+            <li><a class="dropdown-item" href="did-numbers.html"><i class="bi bi-hash me-2"></i>DID Numbers</a></li>
+            <li><a class="dropdown-item" href="services.html#cloud-pbx"><i class="bi bi-cloud me-2"></i>Cloud PBX</a></li>
+            <li><a class="dropdown-item" href="messaging.html"><i class="bi bi-chat-dots me-2"></i>Messaging Solutions</a></li>
+            <li><a class="dropdown-item" href="services.html#voice-routing"><i class="bi bi-diagram-3 me-2"></i>International Voice Routing</a></li>
+            <li><a class="dropdown-item" href="services.html#contact-center"><i class="bi bi-headset me-2"></i>Contact Center Solutions</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a class="nav-link" href="infrastructure.html">Infrastructure</a></li>
+        <li class="nav-item"><a class="nav-link" href="partners.html">Partners</a></li>
+        <li class="nav-item"><a class="nav-link" href="resources.html">Resources</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+      <div class="d-flex align-items-center gap-3">
+        <button id="themeToggle" aria-label="Toggle theme"></button>
+        <a href="contact.html" class="btn-primary-brand d-none d-lg-inline-flex"><span>Get Started</span></a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- ===== SECTION 1: HERO ===== -->
+<section class="hero-section" id="home">
+  <div class="hero-bg-wrapper"></div>
+  <div id="particles-js" style="position:absolute;inset:0;z-index:1;"></div>
+  <div class="container hero-content py-5">
+    <div class="row align-items-center min-vh-100 pb-5">
+      <div class="col-lg-8 col-xl-7 py-5">
+        <div class="hero-badge mb-3">
+          <span class="dot"></span>
+          <span class="code-tag">CARRIER-GRADE INFRASTRUCTURE</span>
+        </div>
+        <h1 class="display-hero mb-3">
+          <span id="typedHeadline"
+            data-phrases='["Global Telecommunications Infrastructure","Enterprise SIP Trunking Solutions","DID Numbers Worldwide","Cloud Messaging Platforms"]'>
+            Global Telecommunications Infrastructure
+          </span><span class="typed-cursor">|</span>
+        </h1>
+        <p class="hero-sub">
+          Figuraid delivers enterprise-grade SIP Trunking, Global DID Numbers, SMS/RCS Messaging, and International Voice Routing — powering operators, platforms, and enterprises worldwide.
+        </p>
+        <div class="hero-cta-group">
+          <a href="contact.html" class="btn-primary-brand"><span><i class="bi bi-rocket-takeoff me-2"></i>Get Started</span></a>
+          <a href="contact.html#contactForm" class="btn-outline-brand"><i class="bi bi-telephone me-2"></i>Contact Sales</a>
+        </div>
+        <div class="d-flex flex-wrap gap-3 mt-4">
+          <span class="security-badge"><i class="bi bi-shield-check me-1"></i>ISO 27001</span>
+          <span class="security-badge"><i class="bi bi-globe me-1"></i>150+ Countries</span>
+          <span class="security-badge"><i class="bi bi-clock-history me-1"></i>99.99% Uptime</span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- Scroll indicator -->
+  <a href="#what-we-do" class="scroll-indicator text-decoration-none">
+    <span>Scroll</span>
+    <i class="bi bi-chevron-down fs-5" style="color:var(--brand-accent)"></i>
+  </a>
+</section>
+
+<!-- ===== SECTION 2: WHAT WE DO ===== -->
+<section class="section-pad bg-surface" id="what-we-do">
+  <div class="container">
+    <div class="text-center mb-5" data-aos="fade-up">
+      <span class="code-tag mb-2 d-inline-block">OUR SERVICES</span>
+      <h2 class="section-title mt-2">What We Do</h2>
+      <span class="accent-line"></span>
+      <p class="section-subtitle">Comprehensive telecommunications solutions built for global scale and enterprise reliability.</p>
+    </div>
+    <div class="row g-4">
+      <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="0">
+        <div class="fig-card">
+          <div class="card-icon"><i class="bi bi-telephone-outbound-fill"></i></div>
+          <div class="card-title">SIP Trunking</div>
+          <p class="card-body-text">Carrier-grade SIP connectivity with scalable voice channels, redundant routing, and global PSTN termination for enterprises and operators.</p>
+          <a href="sip-trunking.html" class="accent-text text-decoration-none fw-600 d-flex align-items-center gap-2 mt-3" style="font-size:0.88rem;font-weight:600;">Learn More <i class="bi bi-arrow-right"></i></a>
+        </div>
+      </div>
+      <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+        <div class="fig-card">
+          <div class="card-icon"><i class="bi bi-hash"></i></div>
+          <div class="card-title">DID Numbers</div>
+          <p class="card-body-text">Virtual phone numbers in 150+ countries. Geographic, toll-free, and international virtual numbers with intelligent inbound routing.</p>
+          <a href="did-numbers.html" class="accent-text text-decoration-none fw-600 d-flex align-items-center gap-2 mt-3" style="font-size:0.88rem;font-weight:600;">Learn More <i class="bi bi-arrow-right"></i></a>
+        </div>
+      </div>
+      <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+        <div class="fig-card">
+          <div class="card-icon"><i class="bi bi-cloud-fill"></i></div>
+          <div class="card-title">Cloud PBX</div>
+          <p class="card-body-text">Feature-rich hosted PBX with auto-attendants, call queues, voicemail-to-email, and seamless integration with existing infrastructure.</p>
+          <a href="services.html#cloud-pbx" class="accent-text text-decoration-none fw-600 d-flex align-items-center gap-2 mt-3" style="font-size:0.88rem;font-weight:600;">Learn More <i class="bi bi-arrow-right"></i></a>
+        </div>
+      </div>
+      <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="50">
+        <div class="fig-card">
+          <div class="card-icon"><i class="bi bi-chat-dots-fill"></i></div>
+          <div class="card-title">Messaging Platforms</div>
+          <p class="card-body-text">Enterprise SMS Gateway, USSD integration, and RCS messaging with robust API access for OTP, notifications, and campaigns.</p>
+          <a href="messaging.html" class="accent-text text-decoration-none fw-600 d-flex align-items-center gap-2 mt-3" style="font-size:0.88rem;font-weight:600;">Learn More <i class="bi bi-arrow-right"></i></a>
+        </div>
+      </div>
+      <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="150">
+        <div class="fig-card">
+          <div class="card-icon"><i class="bi bi-diagram-3-fill"></i></div>
+          <div class="card-title">Voice Routing</div>
+          <p class="card-body-text">Intelligent international voice routing across our global carrier network with least-cost routing and Quality of Service guarantees.</p>
+          <a href="services.html#voice-routing" class="accent-text text-decoration-none fw-600 d-flex align-items-center gap-2 mt-3" style="font-size:0.88rem;font-weight:600;">Learn More <i class="bi bi-arrow-right"></i></a>
+        </div>
+      </div>
+      <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="250">
+        <div class="fig-card">
+          <div class="card-icon"><i class="bi bi-headset"></i></div>
+          <div class="card-title">Contact Center</div>
+          <p class="card-body-text">Omnichannel contact center solutions with ACD, IVR, real-time analytics, and CRM integrations built for modern support operations.</p>
+          <a href="services.html#contact-center" class="accent-text text-decoration-none fw-600 d-flex align-items-center gap-2 mt-3" style="font-size:0.88rem;font-weight:600;">Learn More <i class="bi bi-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SECTION 3: STATS ===== -->
+<section class="section-pad stats-section" id="stats">
+  <div class="container">
+    <div class="text-center mb-5" data-aos="fade-up">
+      <h2 class="section-title">Figuraid by the Numbers</h2>
+      <span class="accent-line"></span>
+    </div>
+    <div class="row g-0">
+      <div class="col-6 col-lg-3" data-aos="zoom-in" data-aos-delay="0">
+        <div class="stat-item">
+          <span class="stat-number" data-count="150" data-suffix="+">150+</span>
+          <span class="stat-label">Countries Covered</span>
+        </div>
+      </div>
+      <div class="col-6 col-lg-3" data-aos="zoom-in" data-aos-delay="100">
+        <div class="stat-item">
+          <span class="stat-number" data-count="99.99" data-suffix="%" data-decimals="2">99.99%</span>
+          <span class="stat-label">Network Uptime SLA</span>
+        </div>
+      </div>
+      <div class="col-6 col-lg-3" data-aos="zoom-in" data-aos-delay="200">
+        <div class="stat-item">
+          <span class="stat-number" data-count="10" data-suffix="M+" data-prefix="">10M+</span>
+          <span class="stat-label">Minutes / Day</span>
+        </div>
+      </div>
+      <div class="col-6 col-lg-3" data-aos="zoom-in" data-aos-delay="300">
+        <div class="stat-item">
+          <span class="stat-number" data-count="500" data-suffix="+">500+</span>
+          <span class="stat-label">Enterprise Clients</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SECTION 4: OUR TECHNOLOGY ===== -->
+<section class="section-pad bg-surface" id="technology">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-6" data-aos="fade-right">
+        <!-- Animated Network Diagram SVG -->
+        <svg viewBox="0 0 480 380" xmlns="http://www.w3.org/2000/svg" class="diagram-svg">
+          <defs>
+            <linearGradient id="lineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" style="stop-color:#502F4C"/>
+              <stop offset="100%" style="stop-color:#C8B8DB"/>
+            </linearGradient>
+          </defs>
+          <!-- Background -->
+          <rect width="480" height="380" rx="16" fill="rgba(13,8,12,0.6)" stroke="rgba(112,88,124,0.2)" stroke-width="1"/>
+          <!-- Grid lines -->
+          <line x1="0" y1="95" x2="480" y2="95" stroke="rgba(112,88,124,0.06)" stroke-width="1"/>
+          <line x1="0" y1="190" x2="480" y2="190" stroke="rgba(112,88,124,0.06)" stroke-width="1"/>
+          <line x1="0" y1="285" x2="480" y2="285" stroke="rgba(112,88,124,0.06)" stroke-width="1"/>
+          <!-- Connection paths -->
+          <path d="M 100 95 L 240 95 L 240 190 L 380 190" fill="none" stroke="url(#lineGrad)" stroke-width="2" stroke-dasharray="6,3"><animate attributeName="stroke-dashoffset" values="0;-18" dur="1.5s" repeatCount="indefinite"/></path>
+          <path d="M 100 190 L 240 190 L 240 285 L 380 285" fill="none" stroke="url(#lineGrad)" stroke-width="2" stroke-dasharray="6,3"><animate attributeName="stroke-dashoffset" values="0;-18" dur="1.8s" repeatCount="indefinite"/></path>
+          <path d="M 100 285 L 240 285" fill="none" stroke="url(#lineGrad)" stroke-width="2" stroke-dasharray="6,3"><animate attributeName="stroke-dashoffset" values="0;-18" dur="2.1s" repeatCount="indefinite"/></path>
+          <!-- Nodes -->
+          <!-- SBC -->
+          <rect x="55" y="68" width="90" height="54" rx="8" fill="rgba(80,47,76,0.8)" stroke="#C8B8DB" stroke-width="1.5"/>
+          <text x="100" y="90" text-anchor="middle" fill="#C8B8DB" font-size="10" font-family="JetBrains Mono, monospace">SBC</text>
+          <text x="100" y="106" text-anchor="middle" fill="rgba(168,178,216,0.8)" font-size="8.5" font-family="Roboto,sans-serif">Session Border</text>
+          <!-- Softswitch -->
+          <rect x="55" y="163" width="90" height="54" rx="8" fill="rgba(80,47,76,0.8)" stroke="#C8B8DB" stroke-width="1.5"/>
+          <text x="100" y="185" text-anchor="middle" fill="#C8B8DB" font-size="10" font-family="JetBrains Mono, monospace">SOFTSWITCH</text>
+          <text x="100" y="201" text-anchor="middle" fill="rgba(168,178,216,0.8)" font-size="8.5" font-family="Roboto,sans-serif">Core Routing</text>
+          <!-- Carrier -->
+          <rect x="55" y="258" width="90" height="54" rx="8" fill="rgba(80,47,76,0.8)" stroke="#70587C" stroke-width="1.5"/>
+          <text x="100" y="280" text-anchor="middle" fill="#70587C" font-size="10" font-family="JetBrains Mono, monospace">CARRIER</text>
+          <text x="100" y="296" text-anchor="middle" fill="rgba(168,178,216,0.8)" font-size="8.5" font-family="Roboto,sans-serif">Interconnect</text>
+          <!-- End points -->
+          <circle cx="380" cy="95" r="20" fill="rgba(112,88,124,0.15)" stroke="#C8B8DB" stroke-width="1.5"/>
+          <text x="380" y="100" text-anchor="middle" fill="#C8B8DB" font-size="9" font-family="JetBrains Mono,monospace">VOIP</text>
+          <circle cx="380" cy="190" r="20" fill="rgba(112,88,124,0.15)" stroke="#C8B8DB" stroke-width="1.5"/>
+          <text x="380" y="195" text-anchor="middle" fill="#C8B8DB" font-size="9" font-family="JetBrains Mono,monospace">PSTN</text>
+          <circle cx="380" cy="285" r="20" fill="rgba(200,184,219,0.15)" stroke="#70587C" stroke-width="1.5"/>
+          <text x="380" y="290" text-anchor="middle" fill="#70587C" font-size="9" font-family="JetBrains Mono,monospace">API</text>
+          <!-- Label -->
+          <text x="240" y="355" text-anchor="middle" fill="rgba(88,92,144,0.7)" font-size="10" font-family="JetBrains Mono,monospace">FIGURAID NETWORK ARCHITECTURE</text>
+        </svg>
+      </div>
+      <div class="col-lg-6" data-aos="fade-left">
+        <span class="code-tag mb-3 d-inline-block">OUR INFRASTRUCTURE</span>
+        <h2 class="section-title mb-3">Built on Carrier-Grade Technology</h2>
+        <p class="text-soft mb-4">Figuraid's infrastructure is designed for reliability, scalability, and global communication — supporting millions of concurrent sessions across redundant, geographically distributed points of presence.</p>
+        <ul class="list-unstyled d-flex flex-column gap-3">
+          <li class="d-flex align-items-start gap-3">
+            <i class="bi bi-check-circle-fill text-primary mt-1" style="color:var(--brand-accent)!important;font-size:1.1rem;flex-shrink:0;"></i>
+            <span class="text-soft"><strong style="color:var(--text)">Session Border Controllers</strong> — Enterprise-grade SBC with TLS/SRTP encryption and DDoS mitigation</span>
+          </li>
+          <li class="d-flex align-items-start gap-3">
+            <i class="bi bi-check-circle-fill mt-1" style="color:var(--brand-accent);font-size:1.1rem;flex-shrink:0;"></i>
+            <span class="text-soft"><strong style="color:var(--text)">Global Softswitch</strong> — Intelligent call routing across Class 4 and Class 5 carrier-grade switches</span>
+          </li>
+          <li class="d-flex align-items-start gap-3">
+            <i class="bi bi-check-circle-fill mt-1" style="color:var(--brand-accent);font-size:1.1rem;flex-shrink:0;"></i>
+            <span class="text-soft"><strong style="color:var(--text)">Redundant Architecture</strong> — N+1 failover with sub-second switchover and zero service interruption</span>
+          </li>
+          <li class="d-flex align-items-start gap-3">
+            <i class="bi bi-check-circle-fill mt-1" style="color:var(--brand-accent);font-size:1.1rem;flex-shrink:0;"></i>
+            <span class="text-soft"><strong style="color:var(--text)">Global Interconnections</strong> — Direct peering with Tier-1 carriers across 6 continents</span>
+          </li>
+        </ul>
+        <a href="infrastructure.html" class="btn-outline-brand d-inline-flex mt-4"><i class="bi bi-server me-2"></i>View Infrastructure</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SECTION 5: WHY CHOOSE FIGURAID ===== -->
+<section class="section-pad bg-grid-pattern" id="why-figuraid">
+  <div class="container">
+    <div class="text-center mb-5" data-aos="fade-up">
+      <span class="code-tag mb-2 d-inline-block">WHY FIGURAID</span>
+      <h2 class="section-title mt-2">The Figuraid Advantage</h2>
+      <span class="accent-line"></span>
+    </div>
+    <div class="row g-4">
+      <div class="col-lg col-md-6" data-aos="fade-up" data-aos-delay="0">
+        <div class="feature-block">
+          <div class="feature-icon"><i class="bi bi-globe-americas"></i></div>
+          <div class="feature-title">Global Reach</div>
+          <p class="text-muted-custom" style="font-size:0.88rem;">150+ countries, 6 continents — ubiquitous connectivity for your global communications footprint.</p>
+        </div>
+      </div>
+      <div class="col-lg col-md-6" data-aos="fade-up" data-aos-delay="80">
+        <div class="feature-block">
+          <div class="feature-icon"><i class="bi bi-shield-lock-fill"></i></div>
+          <div class="feature-title">Enterprise Security</div>
+          <p class="text-muted-custom" style="font-size:0.88rem;">TLS 1.3, SRTP encryption, SIP fraud detection, and regulatory compliance built into every connection.</p>
+        </div>
+      </div>
+      <div class="col-lg col-md-6" data-aos="fade-up" data-aos-delay="160">
+        <div class="feature-block">
+          <div class="feature-icon"><i class="bi bi-lightning-charge-fill"></i></div>
+          <div class="feature-title">Low Latency</div>
+          <p class="text-muted-custom" style="font-size:0.88rem;">Sub-50ms latency via strategically distributed PoPs with intelligent routing to the nearest node.</p>
+        </div>
+      </div>
+      <div class="col-lg col-md-6" data-aos="fade-up" data-aos-delay="240">
+        <div class="feature-block">
+          <div class="feature-icon"><i class="bi bi-bar-chart-fill"></i></div>
+          <div class="feature-title">Elastic Scale</div>
+          <p class="text-muted-custom" style="font-size:0.88rem;">Scale from 10 to 100,000+ concurrent calls with zero lead time. Auto-provisioning via REST API.</p>
+        </div>
+      </div>
+      <div class="col-lg col-md-6" data-aos="fade-up" data-aos-delay="320">
+        <div class="feature-block">
+          <div class="feature-icon"><i class="bi bi-headset"></i></div>
+          <div class="feature-title">24/7 NOC Support</div>
+          <p class="text-muted-custom" style="font-size:0.88rem;">Dedicated Network Operations Center with round-the-clock monitoring, rapid response, and expert engineering support.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SECTION 6: SERVICES OVERVIEW PREVIEW ===== -->
+<section class="section-pad bg-surface" id="services-preview">
+  <div class="container">
+    <div class="text-center mb-5" data-aos="fade-up">
+      <span class="code-tag mb-2 d-inline-block">FULL PORTFOLIO</span>
+      <h2 class="section-title mt-2">Explore Our Services</h2>
+      <span class="accent-line"></span>
+    </div>
+    <div class="row g-4">
+      <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="0">
+        <a href="sip-trunking.html" class="service-preview-card">
+          <span class="card-icon"><i class="bi bi-telephone-outbound-fill"></i></span>
+          <div class="card-title">SIP Trunking</div>
+          <p class="card-desc">Scalable SIP trunks with PSTN interconnection, secure authentication, and global coverage.</p>
+          <span class="card-link">Learn More <i class="bi bi-arrow-right"></i></span>
+        </a>
+      </div>
+      <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="60">
+        <a href="did-numbers.html" class="service-preview-card">
+          <span class="card-icon"><i class="bi bi-hash"></i></span>
+          <div class="card-title">DID Numbers</div>
+          <p class="card-desc">Global virtual phone numbers with intelligent routing, portability, and real-time provisioning.</p>
+          <span class="card-link">Learn More <i class="bi bi-arrow-right"></i></span>
+        </a>
+      </div>
+      <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="120">
+        <a href="services.html#cloud-pbx" class="service-preview-card">
+          <span class="card-icon"><i class="bi bi-cloud-fill"></i></span>
+          <div class="card-title">Cloud PBX</div>
+          <p class="card-desc">Hosted business phone system with advanced call management, IVR, and seamless integration.</p>
+          <span class="card-link">Learn More <i class="bi bi-arrow-right"></i></span>
+        </a>
+      </div>
+      <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="180">
+        <a href="messaging.html" class="service-preview-card">
+          <span class="card-icon"><i class="bi bi-chat-dots-fill"></i></span>
+          <div class="card-title">Messaging Solutions</div>
+          <p class="card-desc">Enterprise SMS, USSD and RCS platforms with high-throughput API access and delivery reporting.</p>
+          <span class="card-link">Learn More <i class="bi bi-arrow-right"></i></span>
+        </a>
+      </div>
+      <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="240">
+        <a href="services.html#voice-routing" class="service-preview-card">
+          <span class="card-icon"><i class="bi bi-diagram-3-fill"></i></span>
+          <div class="card-title">Voice Routing</div>
+          <p class="card-desc">International voice termination with LCR, quality-based routing, and real-time CDR analytics.</p>
+          <span class="card-link">Learn More <i class="bi bi-arrow-right"></i></span>
+        </a>
+      </div>
+      <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+        <a href="services.html#contact-center" class="service-preview-card">
+          <span class="card-icon"><i class="bi bi-headset"></i></span>
+          <div class="card-title">Contact Center</div>
+          <p class="card-desc">Omnichannel contact center platform with ACD, IVR, real-time analytics, and CRM integration.</p>
+          <span class="card-link">Learn More <i class="bi bi-arrow-right"></i></span>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SECTION 7: CTA BANNER ===== -->
+<section class="cta-banner" id="cta">
+  <div class="cta-wave"></div>
+  <div class="container text-center position-relative" style="z-index:1;">
+    <div data-aos="fade-up">
+      <span class="code-tag mb-3 d-inline-block">GET IN TOUCH</span>
+      <h2 class="cta-title">Ready to Power Your Global<br>Communications?</h2>
+      <p style="color:rgba(255,255,255,0.7);max-width:540px;margin:1rem auto 2rem;">Join 500+ enterprise clients and telecom operators who trust Figuraid's infrastructure to run their critical voice and messaging platforms.</p>
+      <div class="d-flex gap-3 justify-content-center flex-wrap">
+        <a href="contact.html" class="btn-primary-brand"><span><i class="bi bi-rocket-takeoff me-2"></i>Get Started</span></a>
+        <a href="contact.html" class="btn-outline-brand" style="border-color:rgba(255,255,255,0.4);color:#fff;"><i class="bi bi-telephone me-2"></i>Talk to Sales</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="row g-5">
+      <div class="col-lg-4 col-md-6">
+        <div class="footer-logo">FIGURAID</div>
+        <p class="footer-tagline">Carrier-grade telecommunications infrastructure for modern global communication platforms.</p>
+        <div class="footer-socials">
+          <a href="#" class="social-icon" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+          <a href="#" class="social-icon" aria-label="Twitter/X"><i class="bi bi-twitter-x"></i></a>
+          <a href="#" class="social-icon" aria-label="GitHub"><i class="bi bi-github"></i></a>
+        </div>
+      </div>
+      <div class="col-lg-2 col-md-6">
+        <div class="footer-heading">Services</div>
+        <ul class="footer-links">
+          <li><a href="sip-trunking.html">SIP Trunking</a></li>
+          <li><a href="did-numbers.html">DID Numbers</a></li>
+          <li><a href="services.html#cloud-pbx">Cloud PBX</a></li>
+          <li><a href="messaging.html">Messaging</a></li>
+          <li><a href="services.html#voice-routing">Voice Routing</a></li>
+          <li><a href="services.html#contact-center">Contact Center</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-2 col-md-6">
+        <div class="footer-heading">Company</div>
+        <ul class="footer-links">
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="partners.html">Partners</a></li>
+          <li><a href="resources.html">Resources</a></li>
+          <li><a href="contact.html">Careers</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-4 col-md-6">
+        <div class="footer-heading">Contact</div>
+        <ul class="footer-links mb-3">
+          <li><a href="mailto:info@figuraid.com"><i class="bi bi-envelope me-2"></i>info@figuraid.com</a></li>
+          <li><a href="tel:+44000000000"><i class="bi bi-telephone me-2"></i>+44 000 000 0000</a></li>
+          <li><span style="color:var(--text-muted);font-size:0.88rem;"><i class="bi bi-geo-alt me-2"></i>London, United Kingdom</span></li>
+        </ul>
+        <div class="footer-heading">Newsletter</div>
+        <form class="footer-newsletter" onsubmit="return false;">
+          <input type="email" placeholder="your@email.com" required />
+          <button type="submit">Subscribe</button>
+        </form>
+      </div>
+    </div>
+  </div>
+  <div class="container">
+    <div class="footer-bottom">
+      <span>© 2026 Figuraid Ltd. All rights reserved.</span>
+      <div class="d-flex gap-3">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- Scripts -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+<script src="js/theme.js"></script>
+<script src="js/counters.js"></script>
+<script src="js/main.js"></script>
+<script>
+  // Particles.js config
+  particlesJS('particles-js', {
+    particles: {
+      number: { value: 80, density: { enable: true, value_area: 900 } },
+      color: { value: '#C8B8DB' },
+      shape: { type: 'circle' },
+      opacity: { value: 0.35, random: true },
+      size: { value: 2.5, random: true },
+      line_linked: { enable: true, distance: 130, color: '#502F4C', opacity: 0.4, width: 1 },
+      move: { enable: true, speed: 1.2, direction: 'none', random: true, out_mode: 'out' }
+    },
+    interactivity: {
+      detect_on: 'canvas',
+      events: { onhover: { enable: true, mode: 'repulse' }, onclick: { enable: false }, resize: true },
+      modes: { repulse: { distance: 80, duration: 0.4 } }
+    },
+    retina_detect: true
+  });
+</script>
+</body>
+</html>

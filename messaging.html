@@ -1,0 +1,315 @@
+﻿<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Enterprise Messaging Solutions from Figuraid — SMS Gateway, USSD Integration, and RCS messaging with high-throughput API access." />
+  <title>Messaging Solutions — Figuraid Ltd</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/dark-light.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <script>(function(){var t=localStorage.getItem('figuraid-theme')||'dark';document.documentElement.setAttribute('data-theme',t);})();</script>
+  <style>
+    .bubble { position:absolute; border-radius:18px; padding:10px 16px; font-size:0.82rem; font-family:var(--font-body); white-space:nowrap; }
+    .bubble-out { background:var(--brand-primary); border:1px solid var(--brand-accent); color:#fff; border-bottom-right-radius:4px; }
+    .bubble-in  { background:var(--bg-elevated); border:1px solid var(--border-color); color:var(--text-soft); border-bottom-left-radius:4px; }
+    @keyframes typewriter { from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)} }
+    .code-line { opacity:0; animation:typewriter 0.3s ease forwards; }
+    .code-line:nth-child(1){animation-delay:.3s}.code-line:nth-child(2){animation-delay:.6s}.code-line:nth-child(3){animation-delay:.9s}.code-line:nth-child(4){animation-delay:1.2s}.code-line:nth-child(5){animation-delay:1.5s}.code-line:nth-child(6){animation-delay:1.8s}.code-line:nth-child(7){animation-delay:2.1s}.code-line:nth-child(8){animation-delay:2.4s}.code-line:nth-child(9){animation-delay:2.7s}.code-line:nth-child(10){animation-delay:3s}
+  </style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg fixed-top" id="mainNavbar">
+  <div class="container">
+    <a class="navbar-brand-logo" href="index.html">FIGURAID</a>
+    <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="navbarCollapse">
+      <ul class="navbar-nav mx-auto gap-1">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="services.html" role="button" data-bs-toggle="dropdown">Services</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="sip-trunking.html"><i class="bi bi-telephone-outbound me-2"></i>SIP Trunking</a></li>
+            <li><a class="dropdown-item" href="did-numbers.html"><i class="bi bi-hash me-2"></i>DID Numbers</a></li>
+            <li><a class="dropdown-item" href="services.html#cloud-pbx"><i class="bi bi-cloud me-2"></i>Cloud PBX</a></li>
+            <li><a class="dropdown-item" href="messaging.html"><i class="bi bi-chat-dots me-2"></i>Messaging Solutions</a></li>
+            <li><a class="dropdown-item" href="services.html#voice-routing"><i class="bi bi-diagram-3 me-2"></i>Voice Routing</a></li>
+            <li><a class="dropdown-item" href="services.html#contact-center"><i class="bi bi-headset me-2"></i>Contact Center Solutions</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a class="nav-link" href="infrastructure.html">Infrastructure</a></li>
+        <li class="nav-item"><a class="nav-link" href="partners.html">Partners</a></li>
+        <li class="nav-item"><a class="nav-link" href="resources.html">Resources</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+      <div class="d-flex align-items-center gap-3">
+        <button id="themeToggle" aria-label="Toggle theme"></button>
+        <a href="contact.html" class="btn-primary-brand d-none d-lg-inline-flex"><span>Get Started</span></a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- SECTION 1: HERO -->
+<section class="page-hero" style="min-height:520px;overflow:hidden;">
+  <!-- Floating message bubbles background -->
+  <div style="position:absolute;inset:0;pointer-events:none;overflow:hidden;">
+    <div class="bubble bubble-out" style="top:20%;right:15%;animation:bubble-float 4s ease infinite;">Hello! Your OTP is 483921 🔐</div>
+    <div class="bubble bubble-in" style="top:35%;right:20%;animation:bubble-float 5s ease infinite 0.5s;opacity:0.7;">Account verified ✅</div>
+    <div class="bubble bubble-out" style="top:55%;right:10%;animation:bubble-float 3.5s ease infinite 1s;opacity:0.6;">Your delivery is on its way 📦</div>
+    <div class="bubble bubble-in" style="bottom:25%;right:25%;animation:bubble-float 4.5s ease infinite 1.5s;opacity:0.5;">Appointment confirmed 📅</div>
+  </div>
+  <div class="container page-hero-content py-5" style="position:relative;z-index:2;">
+    <div class="row justify-content-start">
+      <div class="col-lg-7" data-aos="fade-right">
+        <div class="breadcrumb-custom">
+          <a href="index.html">Home</a><span class="sep">/</span><a href="services.html">Services</a><span class="sep">/</span><span>Messaging</span>
+        </div>
+        <span class="hero-badge mb-3"><span class="dot"></span>ENTERPRISE MESSAGING</span>
+        <h1 class="display-hero mb-3">Enterprise Messaging Infrastructure</h1>
+        <p class="hero-sub">SMS Gateway, USSD Integration, and RCS Messaging — high-throughput API access for notifications, OTP, alerts, and mobile campaigns at global scale.</p>
+        <div class="d-flex gap-3 flex-wrap mt-4">
+          <a href="contact.html" class="btn-primary-brand"><span><i class="bi bi-chat-dots me-2"></i>Get API Access</span></a>
+          <a href="#api-preview" class="btn-outline-brand"><i class="bi bi-code-slash me-2"></i>View API Docs</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 2: MESSAGING SERVICES -->
+<section class="section-pad" id="messaging-services">
+  <div class="container">
+    <div class="text-center mb-5" data-aos="fade-up">
+      <span class="code-tag mb-2 d-inline-block">PLATFORMS</span>
+      <h2 class="section-title mt-2">Messaging Services</h2>
+      <span class="accent-line"></span>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-4" data-aos="fade-up" data-aos-delay="0">
+        <div class="fig-card text-center animate-pulse-glow" style="border-top:3px solid var(--brand-accent);">
+          <div class="card-icon mx-auto" style="font-size:2rem;"><i class="bi bi-phone-fill"></i></div>
+          <div class="card-title">SMS Gateway</div>
+          <p class="card-body-text">Enterprise-grade outbound and inbound SMS gateway with delivery receipts, two-way messaging, and throughput of 1,000+ messages per second. SMPP and REST API connectivity.</p>
+          <div class="mt-3 d-flex flex-wrap gap-2 justify-content-center">
+            <span class="code-tag">SMPP v3.4</span>
+            <span class="code-tag">REST API</span>
+            <span class="code-tag">DLR</span>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+        <div class="fig-card text-center" style="border-top:3px solid var(--brand-accent-gl);">
+          <div class="card-icon mx-auto" style="font-size:2rem;"><i class="bi bi-grid-3x3-gap-fill"></i></div>
+          <div class="card-title">USSD Integration</div>
+          <p class="card-body-text">Real-time USSD session management for mobile banking, account services, and interactive menus. Low latency, session-based communication without data connectivity.</p>
+          <div class="mt-3 d-flex flex-wrap gap-2 justify-content-center">
+            <span class="code-tag">Push/Pull</span>
+            <span class="code-tag">Session Mgmt</span>
+            <span class="code-tag">Callback</span>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+        <div class="fig-card text-center" style="border-top:3px solid var(--brand-accent);">
+          <div class="card-icon mx-auto" style="font-size:2rem;"><i class="bi bi-chat-square-text-fill"></i></div>
+          <div class="card-title">RCS Messaging</div>
+          <p class="card-body-text">Rich Communication Services — the next-gen SMS. Send branded messages with images, carousels, action buttons, and read receipts. Automatic SMS fallback.</p>
+          <div class="mt-3 d-flex flex-wrap gap-2 justify-content-center">
+            <span class="code-tag">Rich Cards</span>
+            <span class="code-tag">Read Receipts</span>
+            <span class="code-tag">SMS Fallback</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 3: USE CASES -->
+<section class="section-pad bg-surface" id="use-cases">
+  <div class="container">
+    <div class="text-center mb-5" data-aos="fade-up">
+      <span class="code-tag mb-2 d-inline-block">USE CASES</span>
+      <h2 class="section-title mt-2">Built For Every Scenario</h2>
+      <span class="accent-line"></span>
+    </div>
+    <div class="use-case-scroll" data-aos="fade-up">
+      <div class="use-case-track">
+        <div class="use-case-chip">
+          <div class="uc-icon"><i class="bi bi-bell-fill"></i></div>
+          <div class="uc-title">Notifications</div>
+          <p style="color:var(--text-muted);font-size:0.8rem;margin-top:0.4rem;">Order updates, shipping alerts, service events</p>
+        </div>
+        <div class="use-case-chip">
+          <div class="uc-icon"><i class="bi bi-exclamation-triangle-fill"></i></div>
+          <div class="uc-title">Critical Alerts</div>
+          <p style="color:var(--text-muted);font-size:0.8rem;margin-top:0.4rem;">Fraud detection, system outages, downtime alerts</p>
+        </div>
+        <div class="use-case-chip">
+          <div class="uc-icon"><i class="bi bi-shield-lock-fill"></i></div>
+          <div class="uc-title">2FA / OTP</div>
+          <p style="color:var(--text-muted);font-size:0.8rem;margin-top:0.4rem;">One-time passwords, multi-factor auth codes</p>
+        </div>
+        <div class="use-case-chip">
+          <div class="uc-icon"><i class="bi bi-megaphone-fill"></i></div>
+          <div class="uc-title">Campaigns</div>
+          <p style="color:var(--text-muted);font-size:0.8rem;margin-top:0.4rem;">Promotional SMS, bulk messaging, re-engagement</p>
+        </div>
+        <div class="use-case-chip">
+          <div class="uc-icon"><i class="bi bi-calendar-check-fill"></i></div>
+          <div class="uc-title">Appointment</div>
+          <p style="color:var(--text-muted);font-size:0.8rem;margin-top:0.4rem;">Booking confirmations, reminders, reschedules</p>
+        </div>
+        <div class="use-case-chip">
+          <div class="uc-icon"><i class="bi bi-credit-card-fill"></i></div>
+          <div class="uc-title">Payment SMS</div>
+          <p style="color:var(--text-muted);font-size:0.8rem;margin-top:0.4rem;">Payment confirmations, receipts, billing alerts</p>
+        </div>
+        <div class="use-case-chip">
+          <div class="uc-icon"><i class="bi bi-question-circle-fill"></i></div>
+          <div class="uc-title">USSD Surveys</div>
+          <p style="color:var(--text-muted);font-size:0.8rem;margin-top:0.4rem;">Interactive menus, feedback collection, mobile data</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 4: API INTEGRATION PREVIEW -->
+<section class="section-pad" id="api-preview">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-5" data-aos="fade-right">
+        <span class="code-tag mb-3 d-inline-block">DEVELOPER API</span>
+        <h2 class="section-title mb-3">Simple. Powerful. REST API.</h2>
+        <span class="accent-line accent-line-left"></span>
+        <p class="text-soft mb-4">Send SMS, manage USSD sessions, and track delivery receipts with a clean REST API. SDKs available for Node.js, Python, PHP, Java, and Go.</p>
+        <ul class="list-unstyled d-flex flex-column gap-2">
+          <li class="d-flex gap-2 text-soft" style="font-size:0.9rem;"><i class="bi bi-check-circle-fill" style="color:var(--brand-accent);flex-shrink:0;margin-top:2px;"></i>99.99% API uptime SLA</li>
+          <li class="d-flex gap-2 text-soft" style="font-size:0.9rem;"><i class="bi bi-check-circle-fill" style="color:var(--brand-accent);flex-shrink:0;margin-top:2px;"></i>1,000+ messages per second throughput</li>
+          <li class="d-flex gap-2 text-soft" style="font-size:0.9rem;"><i class="bi bi-check-circle-fill" style="color:var(--brand-accent);flex-shrink:0;margin-top:2px;"></i>Real-time delivery receipts via webhook</li>
+          <li class="d-flex gap-2 text-soft" style="font-size:0.9rem;"><i class="bi bi-check-circle-fill" style="color:var(--brand-accent);flex-shrink:0;margin-top:2px;"></i>Global routing intelligence via single endpoint</li>
+        </ul>
+        <a href="contact.html" class="btn-primary-brand d-inline-flex mt-4"><span><i class="bi bi-code-slash me-2"></i>Get API Keys</span></a>
+      </div>
+      <div class="col-lg-7" data-aos="fade-left">
+        <div class="code-preview">
+          <div class="code-header">
+            <div class="code-dot red"></div>
+            <div class="code-dot yellow"></div>
+            <div class="code-dot green"></div>
+            <span class="code-lang">POST /v1/messages/sms</span>
+          </div>
+          <div class="code-body">
+            <div class="code-line"><span class="code-comment">// Figuraid SMS API — Send Message</span></div>
+            <div class="code-line"><span class="code-kw">const</span> <span class="code-prop">response</span> = <span class="code-kw">await</span> <span class="code-val">fetch</span>(</div>
+            <div class="code-line">  <span class="code-str">  'https://api.figuraid.com/v1/messages/sms'</span>,</div>
+            <div class="code-line">  {</div>
+            <div class="code-line">    <span class="code-prop">method</span>: <span class="code-str">'POST'</span>,</div>
+            <div class="code-line">    <span class="code-prop">headers</span>: {</div>
+            <div class="code-line">      <span class="code-str">'Authorization'</span>: <span class="code-str">'Bearer YOUR_API_KEY'</span>,</div>
+            <div class="code-line">      <span class="code-str">'Content-Type'</span>: <span class="code-str">'application/json'</span></div>
+            <div class="code-line">    },</div>
+            <div class="code-line">    <span class="code-prop">body</span>: <span class="code-val">JSON.stringify</span>({</div>
+            <div class="code-line">      <span class="code-prop">from</span>: <span class="code-str">'+447700900123'</span>,</div>
+            <div class="code-line">      <span class="code-prop">to</span>:   <span class="code-str">'+14155550100'</span>,</div>
+            <div class="code-line">      <span class="code-prop">text</span>: <span class="code-str">'Your OTP is: 483921. Valid for 5 minutes.'</span>,</div>
+            <div class="code-line">      <span class="code-prop">priority</span>: <span class="code-str">'high'</span>,</div>
+            <div class="code-line">      <span class="code-prop">dlrUrl</span>: <span class="code-str">'https://your.app/webhooks/dlr'</span></div>
+            <div class="code-line">    })</div>
+            <div class="code-line">  }</div>
+            <div class="code-line">);</div>
+            <br/>
+            <div class="code-line"><span class="code-comment">// Response: 202 Accepted</span></div>
+            <div class="code-line"><span class="code-comment">// { "messageId": "msg_xK9q...", "status": "queued" }</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 5: CTA -->
+<section class="section-pad bg-surface" id="msg-cta">
+  <div class="container">
+    <div class="fig-card text-center" style="max-width:700px;margin:0 auto;padding:4rem 2rem;" data-aos="zoom-glow">
+      <i class="bi bi-chat-square-dots-fill" style="font-size:3rem;color:var(--brand-accent);animation:pulse-glow 3s ease infinite;display:block;margin-bottom:1.5rem;"></i>
+      <h2 class="section-title mb-3">Start Sending Messages Today</h2>
+      <p class="text-soft mb-4 mx-auto" style="max-width:460px;">Get API access, allocate a dedicated shortcode or sender ID, and send your first message within minutes.</p>
+      <div class="d-flex gap-3 justify-content-center flex-wrap">
+        <a href="contact.html?service=messaging" class="btn-primary-brand"><span><i class="bi bi-envelope-fill me-2"></i>Request Messaging Access</span></a>
+        <a href="contact.html" class="btn-outline-brand"><i class="bi bi-telephone me-2"></i>Talk to an Expert</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="row g-5">
+      <div class="col-lg-4 col-md-6">
+        <div class="footer-logo">FIGURAID</div>
+        <p class="footer-tagline">Carrier-grade telecommunications infrastructure for modern global communication platforms.</p>
+        <div class="footer-socials">
+          <a href="#" class="social-icon" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+          <a href="#" class="social-icon" aria-label="Twitter/X"><i class="bi bi-twitter-x"></i></a>
+          <a href="#" class="social-icon" aria-label="GitHub"><i class="bi bi-github"></i></a>
+        </div>
+      </div>
+      <div class="col-lg-2 col-md-6">
+        <div class="footer-heading">Services</div>
+        <ul class="footer-links">
+          <li><a href="sip-trunking.html">SIP Trunking</a></li>
+          <li><a href="did-numbers.html">DID Numbers</a></li>
+          <li><a href="services.html#cloud-pbx">Cloud PBX</a></li>
+          <li><a href="messaging.html">Messaging</a></li>
+          <li><a href="services.html#voice-routing">Voice Routing</a></li>
+          <li><a href="services.html#contact-center">Contact Center</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-2 col-md-6">
+        <div class="footer-heading">Company</div>
+        <ul class="footer-links">
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="partners.html">Partners</a></li>
+          <li><a href="resources.html">Resources</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-4 col-md-6">
+        <div class="footer-heading">Contact</div>
+        <ul class="footer-links mb-3">
+          <li><a href="mailto:info@figuraid.com"><i class="bi bi-envelope me-2"></i>info@figuraid.com</a></li>
+          <li><a href="tel:+44000000000"><i class="bi bi-telephone me-2"></i>+44 000 000 0000</a></li>
+          <li><span style="color:var(--text-muted);font-size:0.88rem;"><i class="bi bi-geo-alt me-2"></i>London, United Kingdom</span></li>
+        </ul>
+        <div class="footer-heading">Newsletter</div>
+        <form class="footer-newsletter" onsubmit="return false;">
+          <input type="email" placeholder="your@email.com" required />
+          <button type="submit">Subscribe</button>
+        </form>
+      </div>
+    </div>
+  </div>
+  <div class="container">
+    <div class="footer-bottom">
+      <span>© 2026 Figuraid Ltd. All rights reserved.</span>
+      <div class="d-flex gap-3"><a href="#">Privacy Policy</a><a href="#">Terms of Service</a></div>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script src="js/theme.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
